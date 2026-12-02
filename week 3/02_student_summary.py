@@ -1,0 +1,9 @@
+# 02_student_summary.py
+import student_utils
+
+name = "AAJ"
+marks = [78, 86, 91]
+average = student_utils.calculate_average(marks)
+grade = student_utils.calculate_grade(average)
+summary = student_utils.format_summary(name, average, grade)
+print(summary)
